@@ -1,0 +1,11 @@
+{
+  "name": "cs-fundamentals-handbook",
+  "version": "1.0.0",
+  "description": "Interview-ready computer science notes with tested JavaScript implementations of data structures and algorithms.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Thaniga1411",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["data-structures", "algorithms", "interview-preparation", "dbms", "operating-systems", "computer-networks", "system-design"]
+}
