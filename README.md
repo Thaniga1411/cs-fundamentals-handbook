@@ -3,7 +3,6 @@
 **Interview-ready computer science notes, with tested code for every algorithm.**
 
 ![CI](https://github.com/Thaniga1411/cs-fundamentals-handbook/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-34%20passing-brightgreen)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-blue)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -30,7 +29,38 @@ A study companion for software engineering interviews. Each topic is explained i
 
 ---
 
-## 💻 Code
+## ☕ DSA in Java
+
+19 common interview problems in [`java/`](java/src/main/java/com/thaniga/dsa), each with the idea and its time and space cost. Needs Java 21 and Maven.
+
+| File | Problems |
+|---|---|
+| `ArraysAndHashing` | Two Sum, Group Anagrams, Product Except Self, Maximum Subarray |
+| `PointersAndWindows` | 3Sum, Container With Most Water, Longest Substring Without Repeating Characters |
+| `StacksAndSearch` | Valid Parentheses, Daily Temperatures, Search in Rotated Array, Kth Largest |
+| `ListsAndTrees` | Reverse Linked List, Linked List Cycle, Level Order Traversal, Validate BST |
+| `GraphsAndDp` | Number of Islands, Course Schedule, Coin Change, Longest Common Subsequence |
+| `practice/Practice` | Five exercises I solve myself, with tests |
+
+```bash
+mvn -f java/pom.xml test                                                 # solved problems
+mvn -f java/pom.xml test -Dskip.group=none -Dtest=PracticeTest           # practice exercises
+```
+
+## 🗃️ SQL practice
+
+Ten interview questions in [`sql/queries`](sql/queries), each with the question and the idea: joins, `HAVING`, second highest salary, top N per group, running totals, `LAG`, correlated subqueries and recursive CTEs. The answers are checked by tests.
+
+```bash
+npm run sql          # run all ten (Node.js 22.13 or later, no database to install)
+npm run sql 06       # run one
+```
+
+The same files are written to work in MySQL 8: run `sql/schema.sql` first, then any query.
+
+---
+
+## 💻 Code in JavaScript
 
 Plain modern JavaScript (ES modules) with **zero dependencies**.
 

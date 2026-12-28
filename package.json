@@ -6,6 +6,7 @@
   "license": "MIT",
   "author": "Thaniga1411",
   "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test" },
+  "scripts": { "test": "node --test tests/*.test.js",
+    "sql": "node sql/run.js" },
   "keywords": ["data-structures", "algorithms", "interview-preparation", "dbms", "operating-systems", "computer-networks", "system-design"]
 }
